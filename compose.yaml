@@ -1,0 +1,14 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: my-mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data_l1b:/data/db
+      - ./airbnb:/opt/app:ro
+      - ./mongo-init:/docker-entrypoint-initdb.d:ro
+
+volumes:
+  mongo_data_l1b:

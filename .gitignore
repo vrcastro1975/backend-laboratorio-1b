@@ -1,0 +1,11 @@
+*
+!.gitignore
+!basica/
+!basica/**
+!opcional/
+!opcional/**
+!compose.yaml
+!airbnb/
+!airbnb/**
+!mongo-init/
+!mongo-init/**
